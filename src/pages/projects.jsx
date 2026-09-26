@@ -15,15 +15,21 @@ export default function Projects() {
           link="https://github.com/yourusername/portfolio"
         />
         <ProjectCard
+          title="Autonomous Cyber Readiness Evaluator (ACRE) -- Frontend"
+          description="AI Driven Dashboard that automates RMF process."
+          tech="JavaScript, HTML, Figma"
+          link="https://github.com/yourusername/anime-finder"
+        />
+        <ProjectCard
           title="Pathfinding Visualizer"
           description="An A* algorithm visualizer for exploring shortest paths in a grid."
           tech="Python, Pygame"
           link="https://github.com/yourusername/pathfinding"
         />
         <ProjectCard
-          title="Anime Finder"
-          description="A web app that fetches anime data from the Jikan API."
-          tech="React, REST API"
+          title="Yolked Up"
+          description="A web app workout platform that allows users to track their workouts and progress."
+          tech="React, API"
           link="https://github.com/yourusername/anime-finder"
         />
       </div>
