@@ -6,6 +6,13 @@ export default function Contact() {
           Feel free to reach out via email at 
           <a href="mailto:your@email.com" className="text-indigo-600 underline ml-1">
             paigeinoue@gmail.com
+          </a>. 
+          Or connect with me on 
+          <a 
+            href="https://www.linkedin.com/in/paige-inoue-558489310/" 
+            target="_blank" 
+            rel="noopener noreferrer" className="text-indigo-600 underline ml-1">
+            LinkedIn
           </a>.
         </p>
       </section>
